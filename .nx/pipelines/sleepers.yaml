@@ -1,0 +1,131 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  s-01:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-02:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-03:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-04:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-05:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-06:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-07:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-08:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-09:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-10:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-11:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-12:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-13:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-14:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-15:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-16:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-17:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-18:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-19:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-20:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-21:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-22:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-23:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-24:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
+  s-25:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: "sleep 600"
