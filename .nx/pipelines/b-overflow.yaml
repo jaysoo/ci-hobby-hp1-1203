@@ -1,0 +1,261 @@
+triggers:
+  pull-requests:
+    event: PR
+    branches: ['main']
+
+workflows:
+  j-01:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-02:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-03:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-04:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-05:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-06:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-07:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-08:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-09:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-10:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-11:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-12:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-13:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-14:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-15:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-16:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-17:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-18:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-19:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-20:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-21:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-22:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-23:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-24:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-25:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-26:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-27:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-28:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-29:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-30:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-31:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-32:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-33:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-34:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-35:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-36:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-37:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-38:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-39:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-40:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-41:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-42:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-43:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-44:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-45:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-46:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-47:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-48:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-49:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-50:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
+  j-51:
+    runs-on: linux-small-js
+    steps:
+      - name: Run
+        script: sleep 2
